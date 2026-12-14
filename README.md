@@ -76,7 +76,7 @@ docs/lessons.md        what broke and what I changed
 
 ## Also built
 
-**qa-team:** an AI QA team plugin with Test Manager, Software Tester, Test Automation Engineer, Code Reviewer and Team Lead agents. It plans tests from user stories, runs them in a browser, logs defects with screenshots and builds Playwright + TypeScript automation with the Page Object Model.
+**qa-team:** an AI QA team plugin with Test Manager, Software Tester, Test Automation Engineer and Team Lead agents. It plans tests from user stories, runs them in a browser, logs defects with screenshots and builds Playwright + TypeScript automation with the Page Object Model.
 
 ## About me
 

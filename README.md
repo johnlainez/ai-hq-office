@@ -80,4 +80,4 @@ docs/lessons.md        what broke and what I changed
 
 ## About me
 
-John Emmanuel Lainez. 10+ years in software testing, mostly finance ERP implementations, working directly with US clients. Now building and running agent teams.
+John Emmanuel Lainez. 10+ years in software testing, mostly finance ERP implementations. Now building and running agent teams.
